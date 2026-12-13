@@ -6,6 +6,8 @@ This dataset contains ~7.500 images of bees, captured at the entrance of a bee h
 
 It is also part of the tensorflow dataset: <a href="https://www.tensorflow.org/datasets/catalog/bee_dataset">https://www.tensorflow.org/datasets/catalog/bee_dataset</a>
 
+or https://github.com/uoxyc/datasets/tree/master/tensorflow_datasets/datasets/bee_dataset
+
 All images have multiple labels, such as:
 
 - **cooling_output**  - Indicating that the bee is currently cooling the hive. The bee is flapping its wings while keeping its position stationary, that way it transports fresh air into the hive.
